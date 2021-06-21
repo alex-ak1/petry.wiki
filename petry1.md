@@ -72,5 +72,6 @@
 Первая цепочка отрабатывает и совершает обратный переход, после чего какая-нибудь другая цепочка может захватить себе эту фишку и совершить свой собственный переход.
 
 # более сложный пример
-<img src="https://github.com/alex-ak1/petry/blob/main/img/petry2.png" align="right">
+<img src="https://github.com/alex-ak1/petry/blob/main/img/petry2.png">
+<a href="https://github.com/alex-ak1/petry/raw/main/nets/Petri%20net%201.xml">ссылка на сеть</a>
 Возможны более сложные варианты синхронизации - к примеру должны произойти все три перехода, чтобы произошел основной переход.
