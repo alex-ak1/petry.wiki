@@ -1,5 +1,5 @@
 В данной сети реализуется 2 почти одинаковых примитива - критическая секция (узлы 0 и 1) и семафор (узлы 2 и 3). 
-![Сети](https://github.com/alex-ak1/petry/blob/main/img/petry1.png)
+<img src=https://github.com/alex-ak1/petry/blob/main/img/petry1.png" align="right" />
 
         int[] petry_fishki;
         int[,] petry_in;
